@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+  <variant number="15">
+    <D>15e-3</D>
+    <fmin>0.01e9</fmin>
+    <fmax>45e9</fmax>
+  </variant>
+</data>
